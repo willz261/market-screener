@@ -1,134 +1,5 @@
 [
  {
-  "date": "2026-07-24",
-  "sectors": {
-   "Communication": {
-    "score": -3.54,
-    "score_avg": 0.38,
-    "dir": "DISTRIBUTION",
-    "perf_1W": -4.06,
-    "obv_1W": -2.34,
-    "flow_1W": -3.41
-   },
-   "Consumer Discret.": {
-    "score": -5.09,
-    "score_avg": -2.44,
-    "dir": "DISTRIBUTION",
-    "perf_1W": -4.54,
-    "obv_1W": -0.59,
-    "flow_1W": 6.91
-   },
-   "Materials": {
-    "score": -9.54,
-    "score_avg": -7.19,
-    "dir": "ACCUMULATION",
-    "perf_1W": 2.46,
-    "obv_1W": 1.91,
-    "flow_1W": 14.18
-   },
-   "Financials": {
-    "score": -11.79,
-    "score_avg": -4.61,
-    "dir": "ACCUMULATION",
-    "perf_1W": 0.48,
-    "obv_1W": 0.23,
-    "flow_1W": -27.0
-   },
-   "Utilities": {
-    "score": -13.22,
-    "score_avg": -12.47,
-    "dir": "ACCUMULATION",
-    "perf_1W": 3.0,
-    "obv_1W": 1.97,
-    "flow_1W": -4.26
-   },
-   "Healthcare": {
-    "score": -15.15,
-    "score_avg": -7.85,
-    "dir": "ACCUMULATION",
-    "perf_1W": 2.08,
-    "obv_1W": 2.29,
-    "flow_1W": -34.45
-   },
-   "Energy": {
-    "score": -15.82,
-    "score_avg": -14.1,
-    "dir": "ACCUMULATION",
-    "perf_1W": 2.9,
-    "obv_1W": 4.07,
-    "flow_1W": -7.78
-   },
-   "Technology": {
-    "score": -16.06,
-    "score_avg": -14.46,
-    "dir": "WEAK_RALLY",
-    "perf_1W": 0.1,
-    "obv_1W": -1.8,
-    "flow_1W": -21.73
-   },
-   "Real Estate": {
-    "score": -16.78,
-    "score_avg": -14.36,
-    "dir": "WEAK_RALLY",
-    "perf_1W": 1.59,
-    "obv_1W": -1.81,
-    "flow_1W": -3.7
-   },
-   "Industrials": {
-    "score": -19.32,
-    "score_avg": -16.59,
-    "dir": "ACCUMULATION",
-    "perf_1W": 2.55,
-    "obv_1W": 3.97,
-    "flow_1W": -12.96
-   },
-   "Consumer Staples": {
-    "score": -20.42,
-    "score_avg": -15.92,
-    "dir": "DISTRIBUTION",
-    "perf_1W": -0.86,
-    "obv_1W": -0.19,
-    "flow_1W": -17.85
-   }
-  },
-  "themes": {
-   "Networks & Infra": {
-    "score": 17.35,
-    "score_avg": 5.54,
-    "dir": "ACCUMULATION"
-   },
-   "AI & Data Center": {
-    "score": 11.01,
-    "score_avg": 5.41,
-    "dir": "ACCUMULATION"
-   },
-   "Defense & Aero": {
-    "score": 2.91,
-    "score_avg": -3.28,
-    "dir": "ACCUMULATION"
-   },
-   "Optoelectronics": {
-    "score": -9.43,
-    "score_avg": -15.36,
-    "dir": "DISTRIBUTION"
-   },
-   "Photonics & Laser": {
-    "score": -16.78,
-    "score_avg": -21.9,
-    "dir": "STEALTH_ACCUMULATION"
-   },
-   "European Photonics": {
-    "score": null,
-    "score_avg": null,
-    "dir": "NEUTRAL"
-   }
-  },
-  "macro": {
-   "VIX": 18.579999923706055,
-   "YIELD_SPREAD": 0.87
-  }
- },
- {
   "date": "2026-07-27",
   "sectors": {
    "Communication": {
@@ -11606,6 +11477,135 @@
   },
   "macro": {
    "VIX": 18.719999313354492,
+   "YIELD_SPREAD": 0.86
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "sectors": {
+   "Consumer Staples": {
+    "score": 34.45,
+    "score_avg": 40.6,
+    "dir": "DISTRIBUTION",
+    "perf_1W": -1.06,
+    "obv_1W": -0.36,
+    "flow_1W": -33.09
+   },
+   "Technology": {
+    "score": 19.54,
+    "score_avg": 34.96,
+    "dir": "ACCUMULATION",
+    "perf_1W": 4.33,
+    "obv_1W": 2.26,
+    "flow_1W": -47.43
+   },
+   "Healthcare": {
+    "score": 17.18,
+    "score_avg": 23.33,
+    "dir": "DISTRIBUTION",
+    "perf_1W": -0.91,
+    "obv_1W": -2.25,
+    "flow_1W": -30.44
+   },
+   "Real Estate": {
+    "score": 12.84,
+    "score_avg": 11.53,
+    "dir": "DISTRIBUTION",
+    "perf_1W": -0.57,
+    "obv_1W": -1.16,
+    "flow_1W": -19.97
+   },
+   "Consumer Discret.": {
+    "score": 12.05,
+    "score_avg": 18.2,
+    "dir": "ACCUMULATION",
+    "perf_1W": 0.67,
+    "obv_1W": 1.3,
+    "flow_1W": -25.85
+   },
+   "Financials": {
+    "score": 4.29,
+    "score_avg": 9.01,
+    "dir": "DISTRIBUTION",
+    "perf_1W": -0.98,
+    "obv_1W": -2.62,
+    "flow_1W": -43.93
+   },
+   "Industrials": {
+    "score": 3.63,
+    "score_avg": 6.11,
+    "dir": "ACCUMULATION",
+    "perf_1W": 4.07,
+    "obv_1W": 4.1,
+    "flow_1W": -29.88
+   },
+   "Materials": {
+    "score": -0.27,
+    "score_avg": -0.75,
+    "dir": "WEAK_RALLY",
+    "perf_1W": 0.1,
+    "obv_1W": -1.8,
+    "flow_1W": -22.77
+   },
+   "Utilities": {
+    "score": -0.38,
+    "score_avg": -1.85,
+    "dir": "ACCUMULATION",
+    "perf_1W": 2.1,
+    "obv_1W": 2.56,
+    "flow_1W": -31.9
+   },
+   "Communication": {
+    "score": -1.36,
+    "score_avg": 2.42,
+    "dir": "ACCUMULATION",
+    "perf_1W": 1.07,
+    "obv_1W": 1.02,
+    "flow_1W": -39.03
+   },
+   "Energy": {
+    "score": -1.68,
+    "score_avg": -5.69,
+    "dir": "ACCUMULATION",
+    "perf_1W": 1.88,
+    "obv_1W": 2.26,
+    "flow_1W": -26.83
+   }
+  },
+  "themes": {
+   "Defense & Aero": {
+    "score": -2.88,
+    "score_avg": -6.49,
+    "dir": "ACCUMULATION"
+   },
+   "AI & Data Center": {
+    "score": -7.42,
+    "score_avg": 3.04,
+    "dir": "ACCUMULATION"
+   },
+   "Photonics & Laser": {
+    "score": -7.81,
+    "score_avg": -4.71,
+    "dir": "ACCUMULATION"
+   },
+   "European Photonics": {
+    "score": -8.92,
+    "score_avg": -2.88,
+    "dir": "ACCUMULATION"
+   },
+   "Networks & Infra": {
+    "score": -11.16,
+    "score_avg": -6.11,
+    "dir": "ACCUMULATION"
+   },
+   "Optoelectronics": {
+    "score": -20.47,
+    "score_avg": -15.94,
+    "dir": "ACCUMULATION"
+   }
+  },
+  "macro": {
+   "VIX": 20.709999084472656,
    "YIELD_SPREAD": 0.86
   }
  }
